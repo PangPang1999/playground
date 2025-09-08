@@ -19,6 +19,7 @@
   },
   "homepage": "https://github.com/PangPang1999/playground#readme",
   "dependencies": {
+    "openai": "^5.19.1",
     "tiktoken": "^1.0.22"
   }
 }
