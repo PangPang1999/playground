@@ -1,6 +1,7 @@
 {
   "name": "playground",
   "version": "1.0.0",
+  "type": "module",
   "description": "",
   "main": "index.js",
   "scripts": {
@@ -16,5 +17,8 @@
   "bugs": {
     "url": "https://github.com/PangPang1999/playground/issues"
   },
-  "homepage": "https://github.com/PangPang1999/playground#readme"
+  "homepage": "https://github.com/PangPang1999/playground#readme",
+  "dependencies": {
+    "tiktoken": "^1.0.22"
+  }
 }
